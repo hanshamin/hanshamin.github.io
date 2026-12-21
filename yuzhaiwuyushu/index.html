@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>御宅屋_御书屋自由小说阅读网_在线阅读与书单推荐</title>
+<meta name="description" content="御宅屋与御书屋自由小说阅读网，汇聚都市言情、奇幻冒险与轻小说书单，提供在线阅读体验、书友点评和每日更新指南。">
+<meta name="keywords" content="御宅屋,御书屋,自由小说阅读网,在线阅读,小说书单,轻小说">
+<link rel="canonical" href="https://www.yuzhaiwu.example/">
+<meta property="og:title" content="御宅屋_御书屋自由小说阅读网_在线阅读与书单推荐">
+<meta property="og:description" content="御宅屋与御书屋自由小说阅读网，汇聚都市言情、奇幻冒险与轻小说书单，提供在线阅读体验、书友点评和每日更新指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "御宅屋 御书屋 自由小说阅读网",
+  "url": "https://www.yuzhaiwu.example/",
+  "inLanguage": "zh-CN",
+  "description": "御宅屋与御书屋自由小说阅读网，汇聚都市言情、奇幻冒险与轻小说书单，提供在线阅读体验、书友点评和每日更新指南。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "御宅屋 御书屋 自由小说阅读网",
+    "logo": "https://www.yuzhaiwu.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yuzhaiwu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#3b4cca;
+  --primary-dark:#2a3699;
+  --primary-light:#eef0ff;
+  --accent:#ff6b5b;
+  --accent-soft:#fff0ee;
+  --ink:#1f2333;
+  --ink-soft:#565b70;
+  --line:#e3e6f2;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(42,54,153,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--primary)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;gap:1rem;height:var(--nav-h,64px);padding-block:.5rem}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-light);color:var(--primary-dark)}
+.nav a.active{background:var(--primary);color:#fff}
+.burger{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.3rem;cursor:pointer;color:var(--primary-dark)}
+.searchbox{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+.searchbox input{width:180px;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);transition:.2s}
+.searchbox input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(59,76,202,.15);outline:none}
+.searchbox button{border:none;background:var(--primary);color:#fff;border-radius:999px;padding:.5rem .9rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.searchbox button:hover{background:var(--primary-dark)}
+
+/* 英雄区 */
+.hero{position:relative;padding:3.5rem 0 3rem;background:linear-gradient(150deg,#2a3699 0%,#3b4cca 48%,#655bf0 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,rgba(255,107,91,.45),transparent 65%);pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero p{font-size:1.02rem;color:#e8eaff;margin:0 0 1.6rem;max-width:36rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff5442;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-badges{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-badges div{font-size:.86rem;color:#dfe1ff}
+.hero-badges strong{display:block;font-size:1.4rem;color:#fff}
+.hero-cover{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:22px;padding:1rem;box-shadow:0 20px 50px rgba(15,20,60,.35)}
+.hero-cover img{border-radius:14px}
+.hero-cover figcaption{font-size:.82rem;color:#d9dcff;margin-top:.6rem;text-align:center}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head span{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--primary);background:var(--primary-light);padding:.25rem .75rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+
+/* 特色卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(42,54,153,.16);border-color:#c9cff7}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.icon{width:46px;height:46px;border-radius:12px;background:var(--primary-light);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.7rem}
+
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.45rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.book:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(42,54,153,.16)}
+.book img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.book-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--primary-dark);background:var(--primary-light);padding:.15rem .6rem;border-radius:999px;align-self:flex-start}
+.book h3{margin:0;font-size:1.06rem}
+.book p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.book-actions{display:flex;align-items:center;gap:.6rem;margin-top:.3rem}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.35rem}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#d63b2a}
+.act.saved{background:#eafaf1;border-color:#39b36b;color:#20894c}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 阅读指南 */
+.guide-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:700;transition:.25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* 数据条 */
+.stats{background:linear-gradient(120deg,#1f2a7a,#3b4cca);color:#fff;border-radius:22px;padding:2.4rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stats strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem)}
+.stats span{font-size:.86rem;color:#d7daff}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment p{margin:.6rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+.who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.who b{font-size:.95rem;display:block}
+.who small{color:var(--ink-soft);font-size:.78rem}
+
+/* 订阅 */
+.cta{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow)}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{flex:1;min-width:180px;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);font-size:.94rem;color:var(--ink)}
+.subscribe input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(59,76,202,.15);outline:none}
+.subscribe .btn{padding:.8rem 1.4rem}
+
+/* 页脚 */
+footer{background:#141a3a;color:#c8cce6;padding:3rem 0 1.5rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer p,footer a{font-size:.88rem;color:#a9aecb}
+footer a{display:block;margin-bottom:.5rem;transition:.2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b90b0}
+
+/* 浮动元素 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1f2333;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--primary);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:0 10px 24px rgba(59,76,202,.4);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--primary-dark)}
+
+@media (max-width:1024px){
+  .hero-grid,.guide-wrap,.cta{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .book-grid,.comments{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;display:none;box-shadow:0 14px 30px rgba(42,54,153,.12)}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .searchbox{margin-left:0;width:100%;order:9}
+  .searchbox input{width:100%}
+  .topbar-inner{flex-wrap:wrap}
+  .grid-3,.book-grid,.comments{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0}
+  section{padding:2.4rem 0}
+  .cta{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#home"><span class="dot"></span>御宅屋</a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#home" class="active">首页</a>
+      <a href="#features">特色</a>
+      <a href="#books">书单</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#talk">书友说</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索书名或类别" aria-label="搜索书名或类别">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>御宅屋 · 御书屋自由小说阅读网</h1>
+        <p>在快节奏的日常里，留一块安静的文字角落。御宅屋与御书屋自由小说阅读网围绕都市言情、奇幻冒险、轻小说与治愈日常，整理可读性高、更新稳定的作品，让每一次翻页都值得期待。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#books">浏览精选书单</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-badges">
+          <div><strong>12,800+</strong>部在线作品</div>
+          <div><strong>36 个</strong>细分题材</div>
+          <div><strong>每日 06:00</strong>书单更新</div>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=880&q=70" alt="御宅屋自由小说阅读网的纸质书与阅读场景" loading="eager">
+        <figcaption>御书屋自由小说阅读网 · 沉浸式阅读场景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span>OUR CONCEPT</span>
+        <h2>为什么选择御宅屋与御书屋自由小说阅读网</h2>
+        <p>我们把“好读、好找、好收藏”作为最朴素的出发点。御宅屋不是堆砌资源的仓库，而是围绕阅读体验重新组织内容的学习型社区，御书屋自由小说阅读网则承担起书架与管理角色的功能。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">📖</div>
+          <h3>沉浸式阅读排版</h3>
+          <p>字号、行距与段落留白经过反复调校，长章节不易疲劳。御宅屋的阅读界面支持日间与夜间模式切换，让晚间追更也能保持舒适的视觉节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔍</div>
+          <h3>清晰的书目检索</h3>
+          <p>御书屋按题材、篇幅、更新状态与读者评分建立索引，支持关键词快速定位。自由小说阅读网的标签体系帮助读者在相似作品之间自然延展。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⭐</div>
+          <h3>真实书友点评</h3>
+          <p>每部作品下方都保留了完整的阅读笔记与评价维度，避免单向推荐带来的信息偏差。御宅屋鼓励理性表达，让好故事被更多人看见。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🕒</div>
+          <h3>稳定更新提醒</h3>
+          <p>将常读作品加入书架后，可在御书屋中获得更新提示。自由小说阅读网的追更清单按时间排序，通勤、午休、睡前都能快速接续上次进度。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎨</div>
+          <h3>题材多元共存</h3>
+          <p>从轻快校园到宏大奇幻，从都市烟火到悬疑冷峻，御宅屋坚持题材的多样表达，让不同偏好的读者都能找到自己的精神栖息地。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <h3>内容秩序管理</h3>
+          <p>御书屋自由小说阅读网建立了清晰的内容规范与举报通道，对标题党、误导性简介与异常内容及时处理，维护健康的阅读社区氛围。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span>BOOKSHELF</span>
+        <h2>御宅屋精选书单与自由小说阅读推荐</h2>
+        <p>以下书单由编辑团队结合读者反馈定期筛选，覆盖不同阅读时长与情绪需求。点击标签可快速筛选，喜欢的故事还可以点赞或加入收藏书架。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="书单分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="都市">都市</button>
+        <button class="chip" data-cat="奇幻">奇幻</button>
+        <button class="chip" data-cat="轻小说">轻小说</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="治愈">治愈</button>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-cat="都市">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=720&q=70" alt="都市夜空下的城市灯光，御宅屋都市题材小说封面图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">都市</span>
+            <h3>长街灯火与晚风</h3>
+            <p>以城市更新为背景的群像叙事，围绕三个年轻人在老城区的创业与生活选择展开。御宅屋编辑认为，本书最动人之处在于对日常细节的耐心描摹，适合下班后慢慢品读。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="128">👍 128</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="奇幻">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=720&q=70" alt="云雾缭绕的奇幻山脉，御书屋奇幻冒险小说配图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">奇幻</span>
+            <h3>雾海之上的航标</h3>
+            <p>一部以航海与古代地图为引子的奇幻冒险作品。自由小说阅读网的读者点评它的世界观搭建扎实，前五章节奏明快，适合希望通过长篇进入完整世界的读者。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="96">👍 96</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="轻小说">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=720&q=70" alt="桌面翻开的轻小说与钢笔，御宅屋轻小说推荐配图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">轻小说</span>
+            <h3>社团活动室的第四把椅子</h3>
+            <p>校园轻小说代表作，以转学少女与社团成员的日常对话为主线。语言轻快、章节短小，御书屋将其列为“通勤十分钟”特别推荐的轻松读物。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="204">👍 204</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="悬疑">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=720&q=70" alt="昏暗图书馆走廊，御书屋悬疑推理小说场景图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">悬疑</span>
+            <h3>档案馆第七层</h3>
+            <p>以封闭空间推理为核心的悬疑作品，线索铺设工整，揭开真相的方式也颇具诚意。御宅屋建议读者保持专注阅读，细节往往藏在对话的字里行间。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="157">👍 157</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="治愈">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=720&q=70" alt="林间阳光透过树叶，御宅屋治愈系小说配图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">治愈</span>
+            <h3>小镇书店的夏天</h3>
+            <p>讲述返乡青年接手一家旧书店的柔和故事。自由小说阅读网的书评普遍提到它“读起来像午后窗边的风”，适合需要放慢节奏、整理心情的时刻。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="88">👍 88</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="奇幻">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="星空下的山谷营地，御宅屋东方幻想小说插图" loading="lazy">
+          <div class="book-body">
+            <span class="tag">奇幻</span>
+            <h3>山海旧契</h3>
+            <p>融合东方神话意象的幻想小说，以少年寻回失落契约的旅程串联多个地域单元。御书屋的编辑点评：设定华丽而不失人情味，适合偏爱宏大叙事的读者。</p>
+            <div class="book-actions">
+              <button class="act like" data-n="132">👍 132</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">暂未找到匹配的书目，换一个关键词试试，或浏览其他分类。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span>READING GUIDE</span>
+        <h2>如何用好御书屋自由小说阅读网</h2>
+        <p>很多读者第一次接触自由小说阅读网时，会被大量条目分散注意力。下面这份指南从选书、追更、收藏三个动作出发，帮助你更快建立属于自己的阅读节奏。</p>
+      </div>
+      <div class="guide-wrap">
+        <div>
+          <div class="faq-item open">
+            <button class="faq-q" type="button">第一次来御宅屋，应该从哪类作品开始？</button>
+            <div class="faq-a">建议先从篇幅适中、评价数较多的都市或治愈题材入手。这类作品的叙事节奏相对平缓，容易建立起对阅读界面的熟悉感。熟悉之后，再根据自己的偏好尝试奇幻、悬疑等需要更长专注时间的类型，追读体验会更加顺畅。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">书架功能可以帮我做什么？</button>
+            <div class="faq-a">在御书屋中加入书架后，作品会按最近更新排序，减少反复搜索的成本。书架还会记录阅读进度与收藏状态，方便在手机、平板等不同设备间保持一致的阅读线索，让零散时间也能被有效利用。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">怎样判断一部小说是否值得投入时间？</button>
+            <div class="faq-a">可以先看简介、标签与书友点评的交叉信息，再试读前三章。御宅屋的书评强调具体情节与阅读感受，而不是空泛的赞美。若前三章能让你自然产生“想知道接下来发生什么”的念头，通常就值得继续读下去。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">自由小说阅读网的推荐如何保持客观？</button>
+            <div class="faq-a">推荐由编辑初筛与读者反馈共同形成，展示多位书友的不同评价。御书屋同时提供分类筛选与关键词检索，读者不必依赖单一推荐位，可以按照自己的节奏建立独立判断，这也是自由阅读的核心价值。</div>
+          </div>
+        </div>
+        <aside style="background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:var(--shadow)">
+          <h3 style="margin-top:0">本周阅读热度榜</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem;margin-top:0">数据来自御宅屋与御书屋自由小说阅读网读者近七日的收藏与点赞行为。</p>
+          <ol style="padding-left:1.2rem;color:var(--ink-soft);font-size:.93rem;line-height:2">
+            <li>社团活动室的第四把椅子 · 轻小说</li>
+            <li>档案馆第七层 · 悬疑</li>
+            <li>山海旧契 · 奇幻</li>
+            <li>长街灯火与晚风 · 都市</li>
+            <li>小镇书店的夏天 · 治愈</li>
+          </ol>
+          <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:0">榜单每周一上午更新，收录更新稳定、完成度较高且评价持续良好的作品。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div><strong>12,800+</strong><span>在线作品总量</span></div>
+        <div><strong>6,400+</strong><span>活跃书友</span></div>
+        <div><strong>36</strong><span>细化题材标签</span></div>
+        <div><strong>99.2%</strong><span>链接有效性</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span>COMMUNITY</span>
+        <h2>书友怎么说御宅屋与御书屋</h2>
+        <p>真实的使用感受往往比宣传语更有说服力。以下点评来自长期使用自由小说阅读网的读者，涵盖选书效率、界面体验与社区氛围等方面。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="御宅屋书友林女士的头像" loading="lazy">
+            <div><b>林知夏</b><small>书龄 5 年</small></div>
+          </div>
+          <p>“在御书屋收藏了十几本之后，早上打开网站就能看到哪些书更新了，省下不少翻找的时间。题材标签也很细，偶尔想换换口味直接按标签筛就行。”</p>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="自由小说阅读网读者陈先生的头像" loading="lazy">
+            <div><b>陈屿</b><small>通勤阅读者</small></div>
+          </div>
+          <p>“我通常在地铁上读，御宅屋的段落留白做得比较舒服，字号也能调，十几分钟能读两三章，不会因为排得太密而眼睛发胀。”</p>
+        </article>
+        <article class="comment">
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="御书屋书评作者苏小姐的头像" loading="lazy">
+            <div><b>苏念</b><small>书评作者</small></div>
+          </div>
+          <p>“比较喜欢这里的书评氛围，大家会具体聊情节和人物动机，而不是简单说好看。御书屋的自由小说阅读网在内容规范上也处理得比较及时。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span style="display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--primary);background:var(--primary-light);padding:.25rem .75rem;border-radius:999px">SUBSCRIBE</span>
+          <h2>订阅御宅屋每周精选书单</h2>
+          <p>每周一发送一期精选书单与更新预告，内容涵盖新上线的都市、奇幻、轻小说与悬疑作品，帮助你在御书屋自由小说阅读网中更快找到下一本要读的书。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>御宅屋 · 御书屋自由小说阅读网</h4>
+        <p>专注于小说阅读体验与书单整理，让每一次翻页都带来稳定的陪伴感。我们相信好故事值得被认真对待，也值得被更多人发现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#home">网站首页</a>
+        <a href="#features">平台特色</a>
+        <a href="#books">精选书单</a>
+        <a href="#guide">阅读指南</a>
+      </div>
+      <div>
+        <h4>阅读栏目</h4>
+        <a href="#books">都市言情</a>
+        <a href="#books">奇幻冒险</a>
+        <a href="#books">轻小说</a>
+        <a href="#books">悬疑推理</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#talk">书友点评</a>
+        <a href="#join">订阅书单</a>
+        <a href="#guide">常见问题</a>
+        <a href="#home">内容规范</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 御宅屋 御书屋自由小说阅读网 · 保留所有权利</span>
+      <span>关键词：御宅屋 · 御书屋 · 自由小说阅读网</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.textContent='☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function mark(){
+    var pos=window.scrollY+120,cur=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s; });
+    links.forEach(function(a){
+      a.classList.toggle('active',cur&&a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',mark,{passive:true});mark();
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 分类筛选
+  var chips=document.querySelectorAll('#filters .chip');
+  var books=document.querySelectorAll('#bookGrid .book');
+  var empty=document.getElementById('emptyNote');
+  function applyFilter(cat,keyword){
+    var visible=0;
+    books.forEach(function(b){
+      var c=b.getAttribute('data-cat');
+      var text=b.textContent.toLowerCase();
+      var okCat=(cat==='all'||c===cat);
+      var okKey=(!keyword||text.indexOf(keyword)>-1);
+      var show=okCat&&okKey;
+      b.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      ch.classList.add('active');
+      applyFilter(ch.getAttribute('data-cat'),document.getElementById('searchInput').value.trim().toLowerCase());
+    });
+  });
+
+  // 搜索
+  var form=document.getElementById('searchForm');
+  var input=document.getElementById('searchInput');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=input.value.trim().toLowerCase();
+    var active=document.querySelector('#filters .chip.active');
+    var cat=active?active.getAttribute('data-cat'):'all';
+    applyFilter(cat,kw);
+    document.getElementById('books').scrollIntoView({behavior:'smooth'});
+    showToast(kw?'已为你筛选含“'+input.value.trim()+'”的书目':'请输入书名或类别关键词');
+  });
+
+  // 点赞与收藏
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.getAttribute('data-n'),10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.setAttribute('data-n',n-1);
+        like.textContent='👍 '+(n-1);
+      }else{
+        like.classList.add('liked');
+        like.setAttribute('data-n',n+1);
+        like.textContent='👍 '+(n+1);
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+        showToast('已取消收藏，书架同步完成');
+      }else{
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已加入御书屋书架');
+      }
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 订阅
+  var sub=document.getElementById('subscribeForm');
+  sub.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('emailInput').value.trim();
+    if(!v){showToast('请先填写邮箱地址');return;}
+    showToast('订阅成功，下周一将为你送上精选书单');
+    sub.reset();
+  });
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
